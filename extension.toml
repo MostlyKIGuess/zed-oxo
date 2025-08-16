@@ -1,0 +1,7 @@
+id = "oxo-carbon-theme"
+name = "Oxo-Carbon Themes"
+version = "0.0.1"
+schema_version = 2
+description = "Collection of Oxocarbon and Carbonfox dark themes for Zed."
+repository = "https://github.com/MostlyKIGuess/zed-oxo"
+authors = ["MostlyKIGuess <bruvistrue93@gmail.com>"]
