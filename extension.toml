@@ -1,5 +1,5 @@
-id = "oxo-carbon-theme"
-name = "Oxo-Carbon Themes"
+id = "oxo-fox-theme"
+name = "Oxo-Fox Themes"
 version = "0.0.1"
 schema_version = 2
 description = "Collection of Oxocarbon and Carbonfox dark themes for Zed."
